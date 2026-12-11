@@ -1,0 +1,17 @@
+# Python environments
+Health_AI/Health_AI/.venv/
+Health_AI/Health_AI/venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# Environment secrets
+**/.env
+Health_AI/Health_AI/.streamlit/secrets.toml
+
+# Node dependencies
+health/node_modules/
+
+# Jupyter temporary files
+**/.ipynb_checkpoints/
